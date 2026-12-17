@@ -1,10 +1,10 @@
 export const USER_PROFILE = {
   initials: 'MS',
-  name: 'Mayank Singh',
+  name: 'Satnam Singh',
   tier: 'Gold Member',
-  phone: '+91 8354059397',
-  email: 'mayank.singh@gmail.com',
-  address: '742 Evergreen Terrace, Springfield'
+  phone: '+91 1xxxxxxxx7',
+  email: 'satnam.singh@gmail.com',
+  address: 'rajpura punjab'
 };
 
 export const INITIAL_PRESCRIPTIONS = [
