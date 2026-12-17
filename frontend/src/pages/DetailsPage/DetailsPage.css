@@ -1,0 +1,272 @@
+/* ==========================================================================
+   DetailsPage Styles
+   ========================================================================== */
+
+.details-wrapper {
+    display: grid;
+    grid-template-columns: 460px 1fr;
+    gap: 44px;
+    margin-bottom: 40px;
+    align-items: start;
+}
+
+.details-media-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.details-main-img-box {
+    height: 420px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.details-main-img-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.details-discount-pill {
+    top: 16px;
+    left: 16px;
+    font-size: 13px;
+}
+
+.details-wish-btn {
+    top: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+}
+
+.details-trust-grid {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.details-trust-icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.details-info-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.details-badges-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.product-meta-brand {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.product-detail-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.details-rating {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.details-reviews-count {
+    color: var(--text-muted);
+}
+
+.product-detail-pricing {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.details-current-price {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.details-original-price {
+    font-size: 18px;
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.details-save-badge {
+    color: var(--success);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.details-description {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.details-highlights-wrap {
+    margin-bottom: 24px;
+}
+
+.details-highlights-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.details-highlights-list {
+    list-style: disc;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+}
+
+.details-highlights-list li {
+    margin-bottom: 4px;
+}
+
+.details-purchase-box {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.details-qty-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.details-qty-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.details-subtotal-hint {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.details-cta-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.details-cta-btn {
+    flex: 1;
+    min-width: 160px;
+}
+
+/* Specs Tabs */
+.details-specs-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 28px 32px;
+    margin-bottom: 48px;
+    box-shadow: var(--shadow-sm);
+}
+
+.details-specs-tabs {
+    display: flex;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+}
+
+.details-specs-tab-btn {
+    font-size: 13px;
+    padding: 6px 16px;
+}
+
+.details-specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.details-spec-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.details-spec-value {
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-top: 4px;
+}
+
+.details-dosage-value {
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-top: 6px;
+    font-size: 15px;
+}
+
+.details-dosage-note {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 10px;
+}
+
+.details-related-section {
+    margin-top: 32px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .details-wrapper {
+        grid-template-columns: 380px 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 960px) {
+    .details-wrapper {
+        grid-template-columns: 1fr;
+    }
+    .details-main-img-box {
+        height: 320px;
+    }
+}

@@ -1,0 +1,8 @@
+/* ==========================================================================
+   MedFind - Global Design System Entry Point
+   Component & Page styles are colocated in their respective folders.
+   ========================================================================== */
+
+@import './styles/variables.css';
+@import './styles/base.css';
+@import './styles/ui.css';

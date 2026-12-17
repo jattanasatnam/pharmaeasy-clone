@@ -1,0 +1,510 @@
+/* ==========================================================================
+   ProfilePage Styles
+   ========================================================================== */
+
+.profile-hero-card {
+    background: linear-gradient(135deg, var(--bg-surface), var(--primary-subtle));
+    border: 1px solid var(--primary-light);
+    border-radius: var(--radius-xl);
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.user-identity {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-avatar-badge {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 800;
+    box-shadow: 0 4px 12px var(--accent-glow);
+}
+
+.user-name-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-name-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.user-contact-info {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin-top: 2px;
+}
+
+.user-address-info {
+    font-size: 12.5px;
+    color: var(--primary);
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.profile-hero-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.profile-hero-btn {
+    font-size: 13px;
+    padding: 8px 16px;
+}
+
+/* Stats Grid */
+.profile-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.stat-card-value {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.stat-card-value--primary {
+    color: var(--primary);
+}
+
+.stat-card-value--success {
+    color: var(--success);
+}
+
+.stat-card-label {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+/* Tabs Navigation */
+.profile-tabs-nav {
+    display: flex;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 28px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+}
+
+.profile-tab-btn {
+    padding: 8px 18px;
+    font-size: 13.5px;
+}
+
+/* Orders Tab */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.order-card-id {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.order-card-date {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-left: 12px;
+}
+
+.order-tracking-stepper {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.order-step-icon {
+    font-size: 18px;
+}
+
+.order-step-icon--done {
+    color: var(--success);
+}
+
+.order-step-icon--active {
+    color: var(--primary);
+}
+
+.order-step-icon--muted {
+    color: var(--text-muted);
+}
+
+.order-step-label-muted {
+    color: var(--text-muted);
+}
+
+.order-card-address {
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.order-card-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border-light);
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.order-card-meta {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.order-card-total {
+    font-size: 18px;
+    color: var(--primary);
+}
+
+.order-card-thumbs {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.order-card-thumb {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    border: 1px solid var(--border);
+}
+
+.order-card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 14px;
+}
+
+.order-reorder-btn {
+    font-size: 12.5px;
+    padding: 6px 14px;
+}
+
+/* Wishlist Tab */
+.wishlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.wishlist-heading {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.wishlist-move-all-btn {
+    font-size: 13px;
+}
+
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.wishlist-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+}
+
+.wishlist-card-body {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.wishlist-card-img {
+    width: 70px;
+    height: 70px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.wishlist-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.wishlist-card-category {
+    font-size: 10px;
+}
+
+.wishlist-card-title {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.wishlist-card-price {
+    font-size: 14px;
+    color: var(--primary);
+    font-weight: 800;
+    margin-top: 4px;
+}
+
+.wishlist-card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.wishlist-move-btn {
+    flex: 1;
+    font-size: 12.5px;
+    padding: 6px;
+}
+
+.wishlist-remove-btn {
+    font-size: 12.5px;
+    padding: 6px 12px;
+}
+
+/* Prescriptions Tab */
+.rx-tab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+.rx-upload-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.rx-card-heading {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.rx-upload-subtitle {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.rx-form-field {
+    margin-bottom: 14px;
+}
+
+.rx-form-field--file {
+    margin-bottom: 18px;
+}
+
+.rx-form-label {
+    font-size: 13px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.rx-text-input {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.rx-file-input {
+    width: 100%;
+    padding: 8px;
+    border-radius: var(--radius-md);
+    border: 1px dashed var(--border);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 12px;
+}
+
+.rx-list-col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.rx-list-heading {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.rx-item-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+}
+
+.rx-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.rx-item-id {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.rx-item-doctor {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.rx-item-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.rx-item-medications {
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+}
+
+/* Settings Tab */
+.settings-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 28px;
+    max-width: 680px;
+    box-shadow: var(--shadow-sm);
+}
+
+.settings-heading {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 14px;
+}
+
+.settings-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 12px;
+}
+
+.settings-row-desc {
+    font-size: 12.5px;
+    color: var(--text-muted);
+}
+
+.settings-theme-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 4px;
+}
+
+.settings-theme-btn {
+    font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .profile-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-hero-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+    .profile-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

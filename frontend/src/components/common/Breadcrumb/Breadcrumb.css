@@ -1,0 +1,32 @@
+.breadcrumb {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.breadcrumb--compact {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.breadcrumb-link {
+    background: none;
+    border: none;
+    color: var(--primary);
+    cursor: pointer;
+    padding: 0;
+}
+
+.breadcrumb-link:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb-current {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.breadcrumb--compact .breadcrumb-current {
+    color: inherit;
+    font-weight: inherit;
+}

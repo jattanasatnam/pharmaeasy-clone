@@ -1,0 +1,42 @@
+.qty-controls {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.qty-controls--lg {
+    transform: scale(1.1);
+}
+
+.qty-controls .qty-btn {
+    border: none;
+    background: transparent;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background var(--transition-fast);
+}
+
+.qty-controls .qty-btn:hover:not(:disabled) {
+    background: var(--border);
+}
+
+.qty-controls .qty-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.qty-controls .qty-val {
+    padding: 0 12px;
+    font-weight: 700;
+    font-size: 14px;
+}
